@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: payment
+
+  data:
+    mongodb:
+      username: ${MONGO_USER}
+      password: ${MONGO_PASSWORD}
+      host: ${MONGO_HOST}
+      port: ${MONGO_PORT}
+      database: ${MONGO_DB}
+      authentication-database: ${MONGO_AUTH_DB}
+
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+    enabled: true
+
+  kafka:
+    bootstrap-servers: kafka:9092
+    consumer:
+      group-id: payment-service-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: 'com.innowise.ecommerce.kafka.*'
+        spring.json.value.default.type: com.innowise.ecommerce.kafka.event.OrderCreatedEvent
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+
+external-services:
+  random-number:
+    url: "https://www.random.org/integers/?num=1&min=1&max=100&col=1&base=10&format=plain"
+
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true

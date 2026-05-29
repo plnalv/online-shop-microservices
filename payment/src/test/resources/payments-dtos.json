@@ -1,0 +1,23 @@
+{
+  "paymentSuccess": {
+    "id": "payment-1",
+    "orderId": "order-123",
+    "userId": "user-456",
+    "amount": 100.50,
+    "status": "SUCCESS",
+    "timestamp": "2024-01-15T10:30:00"
+  },
+  "paymentFailed": {
+    "id": "payment-2",
+    "orderId": "order-124",
+    "userId": "user-457",
+    "amount": 75.25,
+    "status": "FAILED",
+    "timestamp": "2024-01-16T14:45:00"
+  },
+  "newPayment": {
+    "orderId": "order-126",
+    "userId": "user-459",
+    "amount": 150.00
+  }
+}

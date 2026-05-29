@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changeset/create-initial-db-schema.yaml
+  - include:
+      file: db/changelog/changeset/insert-initial-items.yaml

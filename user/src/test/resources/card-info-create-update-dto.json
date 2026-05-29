@@ -1,0 +1,32 @@
+{
+  "validCreate": {
+    "userId": 1,
+    "number": "9999888877776666",
+    "holder": "NEW CARD HOLDER",
+    "expirationDate": "2028-12-31"
+  },
+  "duplicateCreate": {
+    "userId": 1,
+    "number": "1234567890123456",
+    "holder": "POLINA ALIYEVA",
+    "expirationDate": "2025-12-31"
+  },
+  "invalidUserCreate": {
+    "userId": 999,
+    "number": "1111333355557777",
+    "holder": "INVALID USER CARD",
+    "expirationDate": "2025-12-31"
+  },
+  "validUpdate": {
+    "userId": 1,
+    "number": "1234567890123456",
+    "holder": "UPDATED HOLDER NAME",
+    "expirationDate": "2029-12-31"
+  },
+  "duplicateUpdate": {
+    "userId": 1,
+    "number": "9876543210987654",
+    "holder": "POLINA ALIYEVA",
+    "expirationDate": "2026-06-30"
+  }
+}

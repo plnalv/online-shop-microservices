@@ -1,0 +1,125 @@
+databaseChangeLog:
+  - changeSet:
+      id: insert-initial-items
+      author: Polina
+      changes:
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 1}
+              - column: {name: name, value: "Book"}
+              - column: {name: price, valueNumeric: 10.99}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 2}
+              - column: {name: name, value: "Pen"}
+              - column: {name: price, valueNumeric: 2.49}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 3}
+              - column: {name: name, value: "Notebook"}
+              - column: {name: price, valueNumeric: 5.99}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 4}
+              - column: {name: name, value: "Pencil"}
+              - column: {name: price, valueNumeric: 1.29}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 5}
+              - column: {name: name, value: "Eraser"}
+              - column: {name: price, valueNumeric: 0.99}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 6}
+              - column: {name: name, value: "Marker"}
+              - column: {name: price, valueNumeric: 1.79}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 7}
+              - column: {name: name, value: "Ruler"}
+              - column: {name: price, valueNumeric: 1.49}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 8}
+              - column: {name: name, value: "Stapler"}
+              - column: {name: price, valueNumeric: 6.99}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 9}
+              - column: {name: name, value: "Calculator"}
+              - column: {name: price, valueNumeric: 15.49}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 10}
+              - column: {name: name, value: "Scissors"}
+              - column: {name: price, valueNumeric: 3.99}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 11}
+              - column: {name: name, value: "Glue"}
+              - column: {name: price, valueNumeric: 2.29}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 12}
+              - column: {name: name, value: "Tape"}
+              - column: {name: price, valueNumeric: 1.99}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 13}
+              - column: {name: name, value: "Highlighter"}
+              - column: {name: price, valueNumeric: 1.89}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 14}
+              - column: {name: name, value: "Folder"}
+              - column: {name: price, valueNumeric: 2.49}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 15}
+              - column: {name: name, value: "Binder"}
+              - column: {name: price, valueNumeric: 4.99}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 16}
+              - column: {name: name, value: "Sticky Notes"}
+              - column: {name: price, valueNumeric: 1.29}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 17}
+              - column: {name: name, value: "Envelope"}
+              - column: {name: price, valueNumeric: 0.89}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 18}
+              - column: {name: name, value: "Paper Clips"}
+              - column: {name: price, valueNumeric: 0.79}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 19}
+              - column: {name: name, value: "Notebook Large"}
+              - column: {name: price, valueNumeric: 8.49}
+        - insert:
+            tableName: items
+            columns:
+              - column: {name: id, valueNumeric: 20}
+              - column: {name: name, value: "Pen Set"}
+              - column: {name: price, valueNumeric: 12.99}

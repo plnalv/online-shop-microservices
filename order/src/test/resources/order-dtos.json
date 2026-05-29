@@ -1,0 +1,90 @@
+{
+  "orderPending": {
+    "id": 10,
+    "userEmail": "polina@example.com",
+    "status": "PENDING",
+    "creationDate": "2024-01-15T10:30:00",
+    "orderItems": [
+      {
+        "id": 1,
+        "itemId": 101,
+        "quantity": 2
+      },
+      {
+        "id": 2,
+        "itemId": 202,
+        "quantity": 1
+      }
+    ]
+  },
+  "orderProcessing": {
+    "id": 11,
+    "userEmail": "polina@example.com",
+    "status": "PROCESSING",
+    "creationDate": "2024-01-16T14:45:00",
+    "orderItems": [
+      {
+        "id": 3,
+        "itemId": 303,
+        "quantity": 5
+      }
+    ]
+  },
+  "orderCompleted": {
+    "id": 12,
+    "userEmail": "polina@example.com",
+    "status": "COMPLETED",
+    "creationDate": "2024-01-17T09:15:00",
+    "orderItems": [
+      {
+        "id": 4,
+        "itemId": 404,
+        "quantity": 3
+      },
+      {
+        "id": 5,
+        "itemId": 505,
+        "quantity": 1
+      }
+    ]
+  },
+  "orderCancelled": {
+    "id": 20,
+    "userEmail": "ivan@example.com",
+    "status": "CANCELLED",
+    "creationDate": "2024-01-18T16:20:00",
+    "orderItems": [
+      {
+        "id": 1,
+        "itemId": 101,
+        "quantity": 1
+      }
+    ]
+  },
+  "order1IT": {
+    "userEmail": "test1@example.com",
+    "orderItems": [
+      {
+        "itemId": 1,
+        "quantity": 2
+      },
+      {
+        "itemId": 2,
+        "quantity": 1
+      }
+    ]
+  },
+  "order2IT": {
+    "userEmail": "test2@example.com",
+    "orderItems": [
+      {
+        "itemId": 1,
+        "quantity": 2
+      },
+      {
+        "itemId": 2,
+        "quantity": 1
+      }
+    ]
+  }
+}

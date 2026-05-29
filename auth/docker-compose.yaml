@@ -1,0 +1,41 @@
+services:
+  auth-service:
+    image: auth-service:latest
+    container_name: auth-service
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 8081:8080
+    depends_on:
+      - auth-service-db
+    environment:
+      DATASOURCE_URL: ${DATASOURCE_URL}
+      DATASOURCE_USERNAME: ${DATASOURCE_USERNAME}
+      DATASOURCE_PASSWORD: ${DATASOURCE_PASSWORD}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY}
+      USER_URL: http://user-service:8080
+      INTERNAL_SECRET: ${INTERNAL_SECRET}
+    networks:
+      - ecommerce-net
+
+  auth-service-db:
+    image: postgres
+    container_name: auth-service-db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - auth_db_data:/var/lib/postgresql/data
+    ports:
+      - 5433:5432
+    networks:
+      - ecommerce-net
+
+volumes:
+  auth_db_data:
+
+networks:
+  ecommerce-net:
+    external: true

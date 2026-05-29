@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: auth-test
+
+  datasource:
+    url: jdbc:tc:postgresql:15-alpine:///testdb
+    username: test
+    password: test
+
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+security:
+  jwt:
+    secret_key: "VFWWGtu6nDOx98ecPkY5kPYft4PsxXQuxZYM8LCj6OY="
+    access_token_expiration: 600000
+    refresh_token_expiration: 604800000

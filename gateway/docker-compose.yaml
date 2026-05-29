@@ -1,0 +1,16 @@
+services:
+  gateway-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gateway-service
+    ports:
+      - 8088:8088
+    environment:
+      GATEWAY_SERVER_PORT: ${GATEWAY_SERVER_PORT}
+    networks:
+      - ecommerce-net
+
+networks:
+  ecommerce-net:
+    external: true

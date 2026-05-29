@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: user-test
+
+  datasource:
+    url: jdbc:tc:postgresql:15-alpine:///testdb
+    username: test
+    password: test
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+  cache:
+    type: redis
+
+logging:
+  level:
+    com.innowise.ecommerce: DEBUG
+    org.springframework.cache: TRACE

@@ -1,0 +1,20 @@
+{
+  "card1": {
+    "id": 1,
+    "number": "1234567890123456",
+    "holder": "POLINA ALIYEVA",
+    "expirationDate": "2025-12-31"
+  },
+  "card2": {
+    "id": 2,
+    "number": "9876543210987654",
+    "holder": "POLINA ALIYEVA",
+    "expirationDate": "2026-06-30"
+  },
+  "card3": {
+    "id": 3,
+    "number": "1111222233334444",
+    "holder": "YUNG LEAN",
+    "expirationDate": "2024-03-31"
+  }
+}

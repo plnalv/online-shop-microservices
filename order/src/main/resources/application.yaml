@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: order
+
+  datasource:
+    url: ${DATASOURCE_URL}
+    username: ${DATASOURCE_USERNAME}
+    password: ${DATASOURCE_PASSWORD}
+
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+    enabled: true
+
+  kafka:
+    bootstrap-servers: kafka:9092
+    consumer:
+      group-id: order-service-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: 'com.innowise.ecommerce.kafka.*'
+        spring.json.value.default.type: com.innowise.ecommerce.kafka.event.PaymentCreatedEvent
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+
+user:
+  service:
+    user-url: ${USER_URL}
+
+auth:
+  service:
+    validate-url: ${AUTH_SERVICE_VALIDATE_URL}
+
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true

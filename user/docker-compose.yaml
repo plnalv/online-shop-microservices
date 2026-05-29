@@ -1,0 +1,54 @@
+services:
+  user-service:
+    image: user-service:latest
+    container_name: user-service
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 8080:8080
+    depends_on:
+      - user-service-db
+      - redis
+    environment:
+      DATASOURCE_URL: ${DATASOURCE_URL}
+      DATASOURCE_USERNAME: ${DATASOURCE_USERNAME}
+      DATASOURCE_PASSWORD: ${DATASOURCE_PASSWORD}
+      REDIS_HOST: ${REDIS_HOST}
+      REDIS_PORT: ${REDIS_PORT}
+      AUTH_SERVICE_VALIDATE_URL: http://auth-service:8080/api/auth/validate
+      INTERNAL_SECRET: ${INTERNAL_SECRET}
+    networks:
+      - ecommerce-net
+
+  user-service-db:
+    image: postgres
+    container_name: user-service-db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - user_db_data:/var/lib/postgresql/data
+    ports:
+      - 5432:5432
+    networks:
+      - ecommerce-net
+
+  redis:
+    image: redis
+    container_name: redis-user
+    ports:
+      - 6379:6379
+    volumes:
+      - redis_data:/data
+    networks:
+      - ecommerce-net
+
+volumes:
+  user_db_data:
+  redis_data:
+
+networks:
+  ecommerce-net:
+    external: true

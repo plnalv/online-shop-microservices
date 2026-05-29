@@ -1,0 +1,14 @@
+{
+  "user1": {
+    "id": 1,
+    "name": "Polina",
+    "surname": "Aliyeva",
+    "email": "polina@example.com"
+  },
+  "user2": {
+    "id": 2,
+    "name": "Ivan",
+    "surname": "Petrov",
+    "email": "ivan@example.com"
+  }
+}
